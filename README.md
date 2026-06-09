@@ -1,31 +1,35 @@
-# L-Shaped Electric Standing Desks in India — Verified Buyer's Research
+# L-Shaped Electric Standing Desks in India — Customizable, Size-Correct Shortlist
 
-A fact-checked comparison of **electric height-adjustable (sit-stand) L-shaped desks** you can actually buy and get delivered in India, built for a **dual-PC corner workstation** (4×6 / 5×6 / 6×6 ft).
+A verified, **size-first** shortlist of electric height-adjustable L-shaped desks for a **4×6 / 5×6 / 6×6 ft dual-PC corner setup** in India. Because no Indian brand stocks a ready-made 6×6 electric L, the list leads with **frame-only / made-to-order** options where you set the top size.
 
 **🔗 Live page:** https://opheliaclarke.github.io/standing-desk-india/
 
-## What's inside
-- **`index.html`** — dark-themed, sortable comparison table + product cards with photos, copy-able contact blocks, and inline-viewable spec PDFs.
-- **`data/standing-desks-india.csv`** — the full data sheet (open in Excel / Google Sheets).
-- **`assets/img/`** — product images.
-- **`assets/pdf/`** — Rife DML1000 official **Manual** and **Catalog** PDFs (view in Chrome).
-
-## The shortlist (ranked by motor quality, warranty, frame-only, proof)
-| Rank | Product | L-shape | Motor brand | Frame-only | Warranty | Price |
+## Shortlist (ranked by motor brand + warranty + size fit)
+| # | Seller | Motor | Frame-only / custom | Hits 6×6? | Warranty | Price |
 |---|---|---|---|---|---|---|
-| ★1 | **Ergologic EL008** (Triple-Motor 90° L) | True L, 1 handset | **TiMOTION (named)** | ✅ Yes | 5 yr* | ~₹55,000 |
-| 2 | **eDeskIndia (L-Type) 3-Motor 3-Stage** | True L, 1 handset | Undisclosed | ✅ Yes | 2 yr | Quote |
-| 3 | **Green Soul Oasis L-Shape Premium** | L (2-pc top) | Undisclosed | ❌ No | Frame 3 yr / Motor 1 yr | ₹42,990 |
-| 4 | **Rife DML1000** (Dual-Motor L Corner) | L corner | Undisclosed | ❌ No | Unstated* | ₹25,500 |
+| 1 | **Mechatronics, Chennai** (LINAK custom L) | **LINAK 🇩🇰 (premium)** | Fully custom | ✅ any size | LINAK std* | ~₹52,000 |
+| 2 | **Ergologic EL008**, Mumbai | **TiMOTION 🇹🇼 (named)** | Frame-only | ✅ arms to ~6 ft | 2–5 yr* | ₹49,750–55,000 |
+| 3 | **Rife 3-Leg L Frame** (no top), Delhi | Undisclosed | Frame-only | ✅ your top | confirm | ₹59,500 |
+| 4 | **eDeskIndia (L-Type) 3-Motor** | Undisclosed | Frame-only | ✅ arm to 1.8 m | 2 yr | Quote |
+| 5 | **ErgoYou Triple-Motor L Frame** | Undisclosed | Frame-only | ✅ your top | 2 yr | See site |
+| 6 | **Aaryaveer, Bengaluru** (budget L frame) | Undisclosed | Frame-only | ✅ your top | confirm | ₹18,000 |
+| 7 | **Lukzer EST-001/UC** (with top) | Undisclosed | ❌ fixed top | ❌ ~5.25×4.6 ft | 1–3 yr | ₹22,998 |
 
-\* Flagged where primary sources disagree — confirm with vendor.
+\* Confirm with vendor — primary sources disagree.
 
-## Key honest caveats
-1. **Only Ergologic names its motor brand** (TiMOTION) on an L-frame. Others hide it — ask in writing.
-2. **No vendor confirmed on-site installation in Punjab** — all ship pan-India by courier (self-assembly). PurpleArk explicitly excludes Punjab.
-3. **No ready-made true 6×6 ft electric L exists.** A **frame-only L-frame** (Ergologic EL008 or eDeskIndia 3M3S) + your own large tops is the only route to a genuine 6×6.
+## The recommendation
+- **Best motor:** Mechatronics (authorised **LINAK Denmark** distributor) — custom L, 240 kg thrust, build any size incl. 6×6.
+- **Best all-round verified:** Ergologic EL008 — **TiMOTION** motors, frame-only, both arms reach ~1800 mm (≈6 ft).
+- **Your Lukzer find:** genuine L and good value, but **90 kg load + undisclosed motor + short warranty = under-built for 12–15 hr/day dual-PC use**, and not customizable. Call +91 99873 78140 to ask about a frame-only version (currently not offered).
 
-## Method
-5-angle web fan-out → primary-source fetch → adversarial 3-vote fact-check per claim (68 claims extracted, 25 verified, 3 refuted/excluded). Specs that couldn't be verified are flagged, not guessed.
+## How to actually get a 6×6
+1. Buy a **frame-only L-base** (rows 1–6) — arms extend to ~6 ft.
+2. Get **two ~6 ft × 2 ft tops** cut locally in Punjab (₹3,000–8,000).
+3. Confirm bolt pattern + single-handset sync before ordering.
 
-*Independent research, not affiliated with any brand. Product images & PDFs © their manufacturers, included for reference. Compiled June 2026.*
+## Files
+- `index.html` — sortable comparison + detail cards + copy-able contacts.
+- `data/standing-desks-india.csv` — full sheet (Excel/Sheets).
+- `assets/img/`, `assets/pdf/` — product images + Rife DML1000 spec PDFs.
+
+*Independent research, not affiliated with any brand. Images © their manufacturers, for reference. Updated June 2026.*
